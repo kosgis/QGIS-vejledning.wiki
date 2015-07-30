@@ -14,6 +14,8 @@ Vælg de enkelte vejledninger nedenfor til at komme igang hvis du er helt ny, el
 
 [4. Tegningsguide](https://github.com/kosgis/QGIS-vejledning/wiki/QGIS-Tegningsguide)
 
+[5. Videovejledning](https://github.com/ballerupgis/QGIS-vejledning/wiki/videovejledning)
+
 **Hvis du er intereseret i at bidrag til denne QGIS Wiki, kan du læse om [mulighederne her](https://github.com/kosgis/QGIS-vejledning/wiki/Bidrag-QGISwiki).**
 
 
