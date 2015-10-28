@@ -1,0 +1,1 @@
+Link til PDF med en oversigt over grundlæggende QGIS funktioner og deres tilsvarende navn i MapInfo:
